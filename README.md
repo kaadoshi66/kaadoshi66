@@ -36,7 +36,7 @@
 
 <div align="center">
 <br><p align="centre"><b>Visitors Count: </b></p>  
-<p align="center"><img align="center" src="https://streak-stats.demolab.com/?user=kaadoshi66&theme=dark&hide_border=false" /></p> 
+<p align="center"><img align="center" src="https://komarev.com/ghpvc/?username=kaadoshi66&label=Visitantes&color=006bed" /></p> 
 <br></div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0744E0&height=120&section=footer"/>
